@@ -1,5 +1,7 @@
 """answer_hr: ответы на типовые вопросы HR."""
 
+from typing import Optional
+
 
 # Типовые вопросы и шаблоны ответов
 HR_QUESTIONS = {
